@@ -37,3 +37,4 @@ enum Scenario {
 }
 
 ```
+You can also look at some [test cases](https://github.com/wesleyhome-com/junit-jupiter-params-generated/blob/master/src/test/kotlin/com/wesleyhome/test/jupiter/kotlin/AnnotationsTest.kt) for more examples.
